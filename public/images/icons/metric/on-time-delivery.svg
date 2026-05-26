@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Metric Icon Wrapper" clip-path="url(#clip0_31_1159)">
+<path id="Rectangle 33" d="M14.4769 2.6643C15.4011 2.6643 16.1506 3.413 16.1507 4.33715V15.2991H2.93C2.00587 15.299 1.25718 14.5494 1.25715 13.6252V4.33715C1.25725 3.41306 2.00591 2.6644 2.93 2.6643H14.4769Z" fill="url(#paint0_linear_31_1159)" stroke="var(--stroke-0, white)" stroke-width="1.33879"/>
+<path id="Rectangle 34" d="M15.4816 7.09867L19.1674 8.94159C19.6777 9.19672 20 9.71823 20 10.2887V13.1232C20 13.955 19.3257 14.6293 18.4939 14.6293H15.4816V7.09867Z" fill="var(--fill-0, #E8261B)"/>
+<path id="Ellipse 7" d="M15.4815 18.0925C16.7292 18.0925 17.7407 17.0811 17.7407 15.8333H13.2222C13.2222 17.0811 14.2337 18.0925 15.4815 18.0925Z" fill="var(--fill-0, #E8261B)"/>
+<path id="Ellipse 8" d="M6.44459 18.0925C7.69231 18.0925 8.70379 17.0811 8.70379 15.8333H4.18538C4.18538 17.0811 5.19686 18.0925 6.44459 18.0925Z" fill="var(--fill-0, #E8261B)"/>
+<rect id="Metric Icon Part" x="-0.833333" y="5.83333" width="10" height="1.66667" rx="0.833333" fill="var(--fill-0, white)"/>
+<rect id="Metric Icon Part_2" x="-0.833333" y="5.83333" width="4.16667" height="1.66667" rx="0.833333" fill="var(--fill-0, white)"/>
+<rect id="Metric Icon Part_3" x="0.833333" y="9.16667" width="5.83333" height="1.66667" rx="0.833333" fill="var(--fill-0, white)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_31_1159" x1="5.27455" y1="12.1818" x2="14.4009" y2="12.0568" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8780"/>
+<stop offset="1" stop-color="#E8261B"/>
+</linearGradient>
+<clipPath id="clip0_31_1159">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

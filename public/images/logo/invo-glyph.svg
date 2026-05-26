@@ -1,0 +1,14 @@
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0 4.1691C0 3.91095 0.29077 3.75982 0.502047 3.90815L9.23978 10.043C10.09 10.6399 10.5961 11.6136 10.5961 12.6524V21.3043C10.5961 21.4804 10.4533 21.6231 10.2772 21.6231H0.318837C0.142748 21.6231 0 21.4804 0 21.3043V4.1691Z" fill="url(#invo-glyph-grad-a)"/>
+  <path d="M21.1924 17.8221C21.1924 18.0803 20.9016 18.2314 20.6903 18.0831L11.9526 11.9483C11.1024 11.3513 10.5963 10.3776 10.5963 9.33882V0.68692C10.5963 0.510832 10.7391 0.368084 10.9152 0.368084H20.8735C21.0496 0.368084 21.1924 0.510832 21.1924 0.686922V17.8221Z" fill="url(#invo-glyph-grad-b)"/>
+  <defs>
+    <linearGradient id="invo-glyph-grad-a" x1="2.61748" y1="17.7085" x2="9.13022" y2="13.2725" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF0E00"/>
+      <stop offset="1" stop-color="#E8261B"/>
+    </linearGradient>
+    <linearGradient id="invo-glyph-grad-b" x1="18.5749" y1="4.28267" x2="12.0622" y2="8.71872" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF0E00"/>
+      <stop offset="1" stop-color="#E8261B"/>
+    </linearGradient>
+  </defs>
+</svg>

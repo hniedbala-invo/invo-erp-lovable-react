@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 140" fill="none">
+  <defs>
+  <linearGradient id="ri-dot-grad" x1="0" y1="0" x2="8" y2="8" gradientUnits="userSpaceOnUse">
+    <stop offset="0.51858" stop-color="#E8261B"/>
+    <stop offset="0.84828" stop-color="#FF8780"/>
+  </linearGradient>
+</defs>
+  <clipPath id="clip-step2"><rect x="0" y="0" width="350" height="140"/></clipPath>
+  <g clip-path="url(#clip-step2)">
+    <!-- Wide horizontal flow lines wystające poza viewport (left negative). -->
+    <g transform="translate(-339,91.89) scale(1.0,1.0) translate(-0.0,-0.0)"><path id="Vector 1489" d="M0 0.5C411.586 0.5 642.346 0.5 1053.93 0.5" stroke="#F0EDED"/></g>
+    <g transform="translate(-38.75,91.89) scale(1.000002654498446,1.0) translate(-0.0,-0.0)"><path id="Vector 1490" d="M753.438 0.5H0" stroke="#F0EDED"/></g>
+    <g transform="translate(-220.5,51.89) scale(1.0,1.0) translate(-0.0,-0.0)"><path id="Vector 1493" d="M1255.18 0.5H0" stroke="#F0EDED"/></g>
+    <g transform="translate(-209,11.89) scale(1.0,1.0) translate(-0.0,-0.0)"><path id="Vector 1494" d="M1245.18 0.5H0" stroke="#F0EDED"/></g>
+    <!-- Stats container 4 bars (40h each, 338 wide z 49.18 offset). -->
+    <g transform="translate(52.18,11.89) scale(1.0,0.975609756097561) translate(-0.0,-0.0)"><path id="Vector 1501" d="M0 0.5H25.6784C35.6075 0.5 45.4983 1.73232 55.1238 4.16871L184.165 36.8313C193.791 39.2677 203.682 40.5 213.611 40.5H338" stroke="#F0EDED"/></g>
+    <g transform="translate(52.18,11.89) scale(1.0,0.975609756097561) translate(-0.0,-0.0)"><path id="Vector 1502" d="M0 0.5H25.6785C35.6076 0.5 45.4983 1.73232 55.1238 4.16871L184.165 36.8313C193.791 39.2677 203.682 40.5 213.611 40.5H338" stroke="#F0EDED"/></g>
+    <g transform="translate(49.18,51.89) scale(1.0,0.975609756097561) translate(-0.0,-0.0)"><path id="Vector 1503" d="M0 0.5H28.2258C38.1396 0.5 48.0153 1.72854 57.6269 4.15753L186.964 36.8425C196.575 39.2715 206.451 40.5 216.365 40.5H341" stroke="#F0EDED"/></g>
+    <g transform="translate(94.68,51.89) scale(1.0,0.975609756097561) translate(-0.0,-0.0)"><path id="Vector 1504" d="M0 0.5H9.9848C23.0759 0.5 36.0788 2.64213 48.4782 6.84148L129.137 34.1585C141.536 38.3579 154.539 40.5 167.63 40.5H252" stroke="#F0EDED"/></g>
+    <g transform="translate(249.93,91.89) scale(1.0,1.0) translate(-0.0,-0.0)"><path id="Vector 1489" d="M0 0.5H790" stroke="#F0EDED"/></g>
+  </g>
+  <!-- Arrow buttons container -->
+  <g transform="translate(130.68, 96.89)">
+    <rect width="85" height="31" rx="244" fill="#ffffff" stroke="#f0eded"/>
+    <g transform="translate(4,4) scale(0.9583333333333334,0.9583333333333334) translate(-0.0,-0.0)"><g id="Frame 36519">
+<path d="M0.5 12C0.5 5.64873 5.64873 0.5 12 0.5V0.5C18.3513 0.5 23.5 5.64873 23.5 12V12C23.5 18.3513 18.3513 23.5 12 23.5V23.5C5.64873 23.5 0.5 18.3513 0.5 12V12Z" fill="#FBFAF9"/>
+<path d="M0.5 12C0.5 5.64873 5.64873 0.5 12 0.5V0.5C18.3513 0.5 23.5 5.64873 23.5 12V12C23.5 18.3513 18.3513 23.5 12 23.5V23.5C5.64873 23.5 0.5 18.3513 0.5 12V12Z" stroke="#F1F1F1"/>
+<path id="Vector 1505" d="M16.5 9.9L12 5.5L7.5 9.9M12 5.5V17.5" stroke="#F0EDED" stroke-linecap="round"/>
+</g></g>
+    <g transform="translate(31,4) scale(0.9583333333333334,0.9583333333333334) translate(-0.0,-0.0)"><g id="Frame 36518">
+<path d="M0.5 12C0.5 5.64873 5.64873 0.5 12 0.5V0.5C18.3513 0.5 23.5 5.64873 23.5 12V12C23.5 18.3513 18.3513 23.5 12 23.5V23.5C5.64873 23.5 0.5 18.3513 0.5 12V12Z" fill="#FBFAF9"/>
+<path d="M0.5 12C0.5 5.64873 5.64873 0.5 12 0.5V0.5C18.3513 0.5 23.5 5.64873 23.5 12V12C23.5 18.3513 18.3513 23.5 12 23.5V23.5C5.64873 23.5 0.5 18.3513 0.5 12V12Z" stroke="#F1F1F1"/>
+<path id="Vector 1505" d="M13.6 17L18 12.5L13.6 8M18 12.5L6 12.5" stroke="#F0EDED" stroke-linecap="round"/>
+</g></g>
+    <g transform="translate(58,4) scale(1.0,1.0) translate(-0.0,-0.0)"><g id="Frame 36520">
+<rect width="23" height="23" rx="11.5" fill="url(#paint0_linear_36_1553)"/>
+<path id="Vector 1505" d="M7 12.6L11.5 17L16 12.6M11.5 17L11.5 5" stroke="white" stroke-linecap="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_36_1553" x1="9.66818" y1="16.6114" x2="9.34757" y2="-0.0934395" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8261B"/>
+<stop offset="1" stop-color="#FF8780"/>
+</linearGradient>
+</defs></g>
+  </g>
+  <rect x="260" y="47.89" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="142" y="21.89" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="72" y="87.89" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="68" y="47.89" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="200" y="19.89" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="299" y="7.89" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="272" y="87.89" width="8" height="8" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+  <rect x="18" y="7.89" width="8" height="8" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+</svg>

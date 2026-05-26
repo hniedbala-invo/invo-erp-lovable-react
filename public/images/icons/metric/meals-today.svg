@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Metric Icon Wrapper">
+<path id="Rectangle 8" d="M1.66667 14.1667H18.3333C18.3333 15.5474 17.214 16.6667 15.8333 16.6667H4.16667C2.78595 16.6667 1.66667 15.5474 1.66667 14.1667Z" fill="url(#paint0_linear_31_1177)"/>
+<path id="Rectangle 9" d="M2.5 12.7015C2.5 13.0781 2.80526 13.3833 3.18182 13.3833H16.8182C17.1947 13.3833 17.5 13.0781 17.5 12.7015C17.5 8.93592 14.4474 5.88331 10.6818 5.88331H9.31818C5.5526 5.88331 2.5 8.93592 2.5 12.7015Z" fill="url(#paint1_linear_31_1177)"/>
+<path id="Rectangle 13" d="M9.16667 5.04998C9.16667 4.58974 9.53976 4.21665 10 4.21665C10.4602 4.21665 10.8333 4.58974 10.8333 5.04998V6.71665H9.16667V5.04998Z" fill="var(--fill-0, #E8261B)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_31_1177" x1="7.93837" y1="14.1667" x2="8.02439" y2="16.5459" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8261B"/>
+<stop offset="1" stop-color="#FF8780"/>
+</linearGradient>
+<linearGradient id="paint1_linear_31_1177" x1="6.20535" y1="7.5083" x2="17.5123" y2="14.4309" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8261B"/>
+<stop offset="1" stop-color="#FF8780"/>
+</linearGradient>
+</defs>
+</svg>

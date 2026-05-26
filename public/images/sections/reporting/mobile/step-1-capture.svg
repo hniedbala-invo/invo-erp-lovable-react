@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 140" fill="none">
+  <defs>
+  <linearGradient id="ri-dot-grad" x1="0" y1="0" x2="8" y2="8" gradientUnits="userSpaceOnUse">
+    <stop offset="0.51858" stop-color="#E8261B"/>
+    <stop offset="0.84828" stop-color="#FF8780"/>
+  </linearGradient>
+</defs>
+  <clipPath id="clip-step1"><rect x="0" y="0" width="350" height="140"/></clipPath>
+  <g clip-path="url(#clip-step1)">
+    <g transform="translate(0,3.89) scale(1.0,0.9882352941176471) translate(-0.0,-0.0)"><path id="Vector 1494" d="M0 0.5H135.921C154.581 0.5 172.312 8.64392 184.47 22.7992L218.314 62.2008C230.472 76.3561 248.203 84.5 266.863 84.5H826" stroke="#F0EDED"/></g>
+    <g transform="translate(0,39.89) scale(1.0,0.9863013698630136) translate(-0.0,-0.0)"><path id="Vector 1493" d="M0 0.5H120.156C139.575 0.5 157.944 9.31695 170.091 24.4683L189.382 48.5317C201.529 63.6831 219.897 72.5 239.317 72.5H825" stroke="#F0EDED"/></g>
+    <g transform="translate(0,90.89) scale(1.0,0.9782608695652174) translate(-0.0,-0.0)"><path id="Vector 1490" d="M0 0.5L111.968 0.5C130.604 0.5 148.314 8.62284 160.472 22.7465L160.909 23.2535C173.067 37.3772 190.777 45.5 209.413 45.5H633" stroke="#F0EDED"/></g>
+    <g transform="translate(0,135.89) scale(1.0,1.0) translate(-0.0,-0.0)"><path id="Vector 1489" d="M0 0.5C247.202 0.5 385.798 0.5 633 0.5" stroke="#F0EDED"/></g>
+  </g>
+  <rect x="121" y="87.89" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="46" y="36.89" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="173" y="68.89" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="84" y="-0.11" width="8" height="8" rx="6" fill="url(#ri-dot-grad)"/>
+  <rect x="34" y="131.89" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="39" y="87.89" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="135" y="36.89" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="135" y="-0.11" width="8" height="8" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  <rect x="5" y="-0.11" width="8" height="8" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+  <rect x="211" y="56.89" width="8" height="8" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+  <rect x="198" y="131.89" width="8" height="8" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+</svg>

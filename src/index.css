@@ -1,0 +1,303 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Fonts ---------- */
+@font-face {
+  font-family: 'STK Bureau Serif';
+  src: url('/fonts/stk-bureau-serif/woff2/STKBureauSerif-Book.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Design tokens (HSL — converted 1:1 from original OKLCH/hex @theme) ----------
+   Values exact-converted from Figma "INVO ERP - Landing" V1.2 tokens.
+   Comment shows the original hex for traceability. */
+@layer base {
+  :root {
+    /* shadcn semantic colors */
+    --background: 0 0% 100%;            /* #ffffff */
+    --foreground: 0 0% 0%;              /* #000000 */
+    --card: 0 0% 100%;                  /* #ffffff */
+    --card-foreground: 0 0% 0%;         /* #000000 */
+    --popover: 0 0% 100%;               /* #ffffff */
+    --popover-foreground: 0 0% 0%;      /* #000000 */
+    --primary: 3.2 81.7% 50.8%;         /* #e8261b */
+    --primary-foreground: 0 0% 100%;    /* #ffffff */
+    --secondary: 30 14.3% 97.3%;        /* #f9f8f7 */
+    --secondary-foreground: 0 0% 0%;    /* #000000 */
+    --muted: 0 2.6% 92.4%;              /* #ecebeb */
+    --muted-foreground: 0 0% 51.8%;     /* #848484 */
+    --accent: 0 0% 96.1%;               /* #f5f5f5 */
+    --accent-foreground: 0 0% 0%;       /* #000000 */
+    --destructive: 0 84.2% 60.2%;       /* #ef4444 */
+    --destructive-foreground: 0 0% 100%;/* #ffffff */
+    --border: 0 2.6% 92.4%;             /* #ecebeb */
+    --input: 0 2.6% 92.4%;              /* #ecebeb */
+    --ring: 3.2 81.7% 50.8%;            /* #e8261b */
+
+    /* Brand additional */
+    --brand: 3.2 81.7% 50.8%;           /* #e8261b */
+    --brand-coral: 3.3 100% 75.1%;      /* #ff8780 */
+    --brand-pill-from: 3.5 100% 96.7%;  /* #ffefee */
+    --brand-pill-mid: 0 100% 97.3%;     /* #fff1f1 */
+    --brand-bg-light: 3.7 100% 96.9%;   /* #fff0ef */
+
+    /* Neutrals (text / surface) */
+    --text: 0 0% 0%;                    /* #000000 */
+    --text-muted: 0 0% 54.1%;           /* #8a8a8a */
+    --text-muted-alt: 0 0% 51.8%;       /* #848484 */
+    --bg: 0 0% 100%;                    /* #ffffff */
+    --surface-tint: 30 20% 98%;         /* #fbfaf9 */
+    --surface-tint-2: 30 14.3% 97.3%;   /* #f9f8f7 */
+
+    /* Border tokens (light → strong) */
+    --border-softest: 0 0% 94.5%;       /* #f1f1f1 */
+    --border-soft: 0 0% 93.3%;          /* #eeeeee */
+    --border-light: 0 2.6% 92.4%;       /* #ecebeb */
+    --border-medium: 0 9.1% 93.5%;      /* #f0eded */
+    --border-strong: 0 0% 88.6%;        /* #e2e2e2 */
+    --border-placeholder: 0 0% 80.8%;   /* #cecece */
+
+    /* State */
+    --success: 124.8 73.8% 32.9%;       /* #169220 */
+
+    --radius: 0.75rem;                  /* 12px → rounded-md */
+
+    /* Gradient tokens — as real CSS variables so inline `var(--gradient-*)` resolves
+       (Tailwind v3 has no @theme; these mirror the original background-image tokens 1:1). */
+    --gradient-brand: linear-gradient(135.726deg, rgb(232, 38, 27) 51.858%, rgb(255, 135, 128) 84.828%);
+    --gradient-pill: linear-gradient(166deg, rgb(232, 38, 27) 52%, rgb(255, 135, 128) 85%);
+    --gradient-bars: linear-gradient(170.456deg, rgb(232, 38, 27) 5.7534%, rgba(255, 135, 128, 0.3) 91.8%);
+    --gradient-bars-tilted: linear-gradient(-3.17351deg, rgb(232, 38, 27) 28.345%, rgb(255, 135, 128) 99.633%);
+    --gradient-savings: linear-gradient(162.585deg, rgb(255, 255, 255) 45.003%, rgb(255, 135, 128) 106.69%);
+    --gradient-gray-soft: linear-gradient(to left, rgba(214, 205, 196, 0.5), rgba(230, 224, 217, 0.5));
+    --gradient-ssot-active: linear-gradient(30.938deg, #e8261b 23.991%, #ff8780 103.34%);
+    --gradient-brand-soft: linear-gradient(135.7deg, rgb(232, 38, 27) 52%, rgb(255, 135, 128) 85%);
+    --gradient-brand-horizontal: linear-gradient(58.5deg, rgb(232, 38, 27) 24%, rgb(255, 135, 128) 103%);
+    --gradient-value: linear-gradient(125.3deg, rgb(232, 38, 27) 45%, rgb(255, 135, 128) 107%);
+    --gradient-value-steep: linear-gradient(148.279deg, rgb(232, 38, 27) 45.003%, rgb(255, 135, 128) 106.69%);
+    --gradient-impact-dark: linear-gradient(135deg, #2a0e0d 0%, #6b1c17 35%, #e8261b 75%, #ff8780 100%);
+    --gradient-sticky-fade: linear-gradient(to top, rgb(255 255 255 / 0.95) 0%, rgb(255 255 255 / 0.6) 50%, transparent 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+  }
+}
+
+/* ---------- Utilities / components ---------- */
+@layer components {
+  /* red-pill highlight (H1/H2 emphasis) */
+  .red-pill {
+    background-image: theme('backgroundImage.gradient-red-pill');
+    color: hsl(var(--brand));
+    padding-inline: 12px;
+    padding-block: 4px;
+    border-radius: 12px;
+    display: inline-block;
+  }
+
+  /* Active pagination dot — brand gradient pill (ProblemSection slider) */
+  .pagination-dot-active {
+    background-image: theme('backgroundImage.gradient-pill');
+  }
+}
+
+@layer utilities {
+  /* scrollbar-none — horizontal sliders on mobile */
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ===================================================================
+   GSAP reveal pre-hide — eliminates FOUC (1:1 from original main.css).
+   =================================================================== */
+.ssot-reveal,
+.solution-heading > *,
+.solution-card,
+.problem-heading > *,
+.problem-card,
+.problem-leads-to,
+.problem-outcome,
+.outcomes-title,
+.outcomes-card,
+.outcomes-transition,
+.impact-heading > *,
+.impact-metric,
+.impact-callout,
+.cee-title,
+.cee-card,
+.cee-photo,
+.cee-callout,
+.od-item,
+.od-canvas,
+.industries-heading > *,
+.industries-feature,
+.industries-benefit,
+.industries-transition,
+.ri-header > *,
+.ri-flow,
+.ri-step,
+.platform-reveal,
+.cta-footer-reveal,
+.industry-tabs-reveal,
+.trust-reveal,
+.hero-eyebrow,
+.hero-headline-line-1,
+.hero-headline-line-2,
+.hero-subhead,
+.hero-cta-group > *,
+.hero-metric-card {
+  opacity: 0;
+}
+
+.ri-flow path.ri-path {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+}
+.ri-red-dot {
+  transform: scale(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .ssot-reveal,
+  .solution-heading > *,
+  .solution-card,
+  .problem-heading > *,
+  .problem-card,
+  .problem-leads-to,
+  .problem-outcome,
+  .outcomes-title,
+  .outcomes-card,
+  .outcomes-transition,
+  .impact-heading > *,
+  .impact-metric,
+  .impact-callout,
+  .cee-title,
+  .cee-card,
+  .cee-photo,
+  .cee-callout,
+  .od-item,
+  .od-canvas,
+  .industries-heading > *,
+  .industries-feature,
+  .industries-benefit,
+  .industries-transition,
+  .ri-header > *,
+  .ri-flow,
+  .ri-step,
+  .platform-reveal,
+  .cta-footer-reveal,
+  .industry-tabs-reveal,
+  .trust-reveal,
+  .hero-eyebrow,
+  .hero-headline-line-1,
+  .hero-headline-line-2,
+  .hero-subhead,
+  .hero-cta-group > *,
+  .hero-metric-card {
+    opacity: 1 !important;
+  }
+  .ri-flow path.ri-path {
+    stroke-dasharray: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .ri-red-dot {
+    transform: none !important;
+  }
+}
+
+/* ---------- Component-scoped animations ported from Vue <style scoped> ---------- */
+.drawer-enter {
+  animation: drawer-slide-in 400ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+@keyframes drawer-slide-in {
+  from { transform: translateY(-12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.drawer-panel,
+.drawer-footer {
+  animation: panel-enter 500ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+.drawer-panel { animation-delay: 100ms; }
+.drawer-footer { animation-delay: 180ms; }
+@keyframes panel-enter {
+  from { transform: translateY(-8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.dot-grid-svg svg { width: 100%; height: 100%; display: block; }
+.hero-grid-svg svg { width: 100%; height: 100%; display: block; }
+.hero-typed-cursor {
+  height: 1em;
+  animation: heroCursorBlink 0.8s steps(2) infinite;
+}
+@keyframes heroCursorBlink {
+  0%, 50% { opacity: 1; }
+  50.01%, 100% { opacity: 0; }
+}
+
+.od-expand-enter {
+  opacity: 0;
+  transform: scale(0.94);
+  clip-path: inset(15% 15% 15% 15% round 12px);
+}
+.od-expand-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  clip-path: inset(0 0 0 0 round 0);
+  transition:
+    opacity 600ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    clip-path 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sticky-cta-enter {
+  animation: sticky-cta-in 400ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+@keyframes sticky-cta-in {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* FinancialImpactSection — photo-blend aside */
+.impact-aside {
+  background-image: url('/images/sections/impact-mobile.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+@media (min-width: 1024px) {
+  .impact-aside {
+    background-image:
+      url('/images/sections/impact-photo.webp'),
+      var(--gradient-impact-dark);
+    background-size: cover, cover;
+    background-position: center bottom, center;
+    background-repeat: no-repeat, no-repeat;
+    background-blend-mode: luminosity, normal;
+  }
+}

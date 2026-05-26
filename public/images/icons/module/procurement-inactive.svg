@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 17">
+<path id="Rectangle 78" d="M26.0577 11C28.0673 11 29.5092 12.9375 28.9318 14.8623L27.132 20.8623C26.7512 22.1312 25.5827 23 24.2579 23H12.2345C10.9097 23 9.74121 22.1312 9.36047 20.8623L7.56067 14.8623C6.98322 12.9375 8.4251 11 10.4347 11H26.0577Z" fill="url(#paint0_linear_36_1485)" stroke="var(--stroke-0, #F9F8F7)" stroke-width="2"/>
+<circle id="Ellipse 26" cx="13.7462" cy="25" r="2" fill="url(#paint1_linear_36_1485)"/>
+<circle id="Ellipse 27" cx="22.7462" cy="25" r="2" fill="url(#paint2_linear_36_1485)"/>
+<path id="Vector 1475" d="M11.0486 18.7234L6.96103 7.56979C6.74446 6.97884 6.18201 6.58594 5.55263 6.58594L3.22198 6.58594" stroke="url(#paint3_linear_36_1485)" stroke-width="2" stroke-linecap="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_36_1485" x1="10.2462" y1="17.5" x2="28.7462" y2="17" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6CDC4"/>
+<stop offset="1" stop-color="#E6E0D9"/>
+</linearGradient>
+<linearGradient id="paint1_linear_36_1485" x1="15.7462" y1="25" x2="11.7462" y2="25" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6CDC4"/>
+<stop offset="1" stop-color="#E6E0D9"/>
+</linearGradient>
+<linearGradient id="paint2_linear_36_1485" x1="24.7462" y1="25" x2="20.7462" y2="25" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6CDC4"/>
+<stop offset="1" stop-color="#E6E0D9"/>
+</linearGradient>
+<linearGradient id="paint3_linear_36_1485" x1="10.7539" y1="12" x2="3.25387" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6CDC4"/>
+<stop offset="1" stop-color="#E6E0D9"/>
+</linearGradient>
+</defs>
+</svg>

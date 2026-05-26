@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 140" fill="none">
+  <defs>
+    <linearGradient id="ri-icon-grad" x1="0" y1="0" x2="12" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0.51858" stop-color="#E8261B"/>
+      <stop offset="0.84828" stop-color="#FF8780"/>
+    </linearGradient>
+  </defs>
+  <!-- Card 1: active red border + 6 red metric icons (2x3 grid) -->
+  <g transform="translate(30, 30)">
+    <rect width="90" height="80" rx="20" fill="#ffffff" stroke="#e8261b"/>
+    <rect x="19" y="22" width="12" height="12" rx="6" fill="url(#ri-icon-grad)"/>
+    <rect x="35" y="22" width="12" height="12" rx="6" fill="url(#ri-icon-grad)"/>
+    <rect x="51" y="22" width="12" height="12" rx="6" fill="url(#ri-icon-grad)"/>
+    <rect x="19" y="38" width="12" height="12" rx="6" fill="url(#ri-icon-grad)"/>
+    <rect x="35" y="38" width="12" height="12" rx="6" fill="url(#ri-icon-grad)"/>
+    <rect x="51" y="38" width="12" height="12" rx="6" fill="url(#ri-icon-grad)"/>
+  </g>
+  <!-- Card 2: gray border + 5 white outline icons (3 top, 2 bottom centered) -->
+  <g transform="translate(130, 30)">
+    <rect width="90" height="80" rx="20" fill="#ffffff" stroke="#ecebeb"/>
+    <rect x="19" y="22" width="12" height="12" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+    <rect x="35" y="22" width="12" height="12" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+    <rect x="51" y="22" width="12" height="12" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+    <rect x="27" y="38" width="12" height="12" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+    <rect x="43" y="38" width="12" height="12" rx="20" fill="#ffffff" stroke="#f1f1f1"/>
+  </g>
+  <!-- Card 3: gray border + 5 surface-tint icons (3 top, 2 bottom centered) -->
+  <g transform="translate(230, 30)">
+    <rect width="90" height="80" rx="20" fill="#ffffff" stroke="#ecebeb"/>
+    <rect x="19" y="22" width="12" height="12" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+    <rect x="35" y="22" width="12" height="12" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+    <rect x="51" y="22" width="12" height="12" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+    <rect x="27" y="38" width="12" height="12" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+    <rect x="43" y="38" width="12" height="12" rx="20" fill="#fbfaf9" stroke="#f1f1f1"/>
+  </g>
+</svg>

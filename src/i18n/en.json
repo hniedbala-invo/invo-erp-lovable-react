@@ -1,0 +1,309 @@
+{
+  "nav": {
+    "solution": "Solution",
+    "industries": "Industries",
+    "platform": "Platform",
+    "intelligence": "Intelligence",
+    "impact": "Impact",
+    "menu": "Menu",
+    "footer": {
+      "platform": "Platform",
+      "system": "System",
+      "legal": "Legal",
+      "ourTeam": "Our Team",
+      "reportingIntelligence": "Reporting Intelligence",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "copyright": "© 2026 INVO ERP. All rights reserved."
+    },
+    "ariaMain": "Main navigation",
+    "ariaFooter": "Footer navigation",
+    "ariaMobile": "Mobile navigation",
+    "ariaToggle": "Toggle navigation"
+  },
+  "cta": {
+    "bookDemo": "Book a demo",
+    "seeHow": "See how it works",
+    "contactUs": "Contact us"
+  },
+  "hero": {
+    "eyebrow": "next gen of erp",
+    "headline": "One system to run complex",
+    "phrases": [
+      "service operations.",
+      "healthcare catering.",
+      "facility management.",
+      "medical transport."
+    ],
+    "subhead": "Manage contracts, operations, and performance across catering, facility management, and medical transport — in one unified platform.",
+    "metrics": {
+      "meals": { "title": "Meals Today", "value": "12,450", "delta": "+3.2%", "caption": "vs yesterday" },
+      "ontime": { "title": "On-time delivery", "value": "97.3%", "delta": "+1.1pp", "caption": "vs yesterday" },
+      "diet": { "title": "Diet accuracy", "value": "98.7%", "delta": "+0.5pp", "caption": "vs yesterday" }
+    },
+    "footerCalloutTitle": "See your operations in",
+    "footerCalloutEmphasis": "one system"
+  },
+  "industries": {
+    "tabs": {
+      "catering": { "label": "Catering for Healthcare", "labelLines": ["Catering for", "Healthcare"] },
+      "facility": { "label": "Facility Management", "labelLines": ["Facility", "Management"] },
+      "transport": { "label": "Medical Transport", "labelLines": ["Medical", "Transport"] }
+    },
+    "eyebrow": "Industries",
+    "headingLead": "Built for",
+    "subtitle": "INVO connects menu cycles, production, procurement, and reporting into one system — built around how a real catering operation runs, not how an ERP vendor thinks it should.",
+    "compactTabs": {
+      "catering": { "label": "Healthcare Catering", "labelLines": ["Healthcare", "Catering"] },
+      "facility": { "label": "Facility Management", "labelLines": ["Facility", "Management"] },
+      "transport": { "label": "Medical Transport", "labelLines": ["Medical", "Transport"] }
+    },
+    "content": {
+      "catering": {
+        "pillLabel": "Healthcare Catering",
+        "breakdown": {
+          "widgetTitle": "Diet Plans",
+          "rows": [
+            { "label": "Standard", "value": "58%" },
+            { "label": "Diabetic", "value": "18%" },
+            { "label": "Low-sodium", "value": "12%" }
+          ]
+        },
+        "crm": { "badgeLabel": "Catering CRM", "tiles": ["Menus", "Orders", "Diet Plans"] },
+        "chart": { "widgetTitle": "Meals Orders", "delta": "+3.2%" },
+        "benefits": [
+          { "title": "Defend contract margins as costs shift", "body": "Monitor real cost-per-meal against contracted rates. Identify margin erosion before it impacts the P&L — across all hospitals and menu cycles." },
+          { "title": "Diet compliance without spreadsheets", "body": "Connect patient diets, allergens, and special needs to production. Catch errors before meals leave the kitchen." },
+          { "title": "Scale across hospitals without scaling chaos", "body": "Add a new hospital contract without overhauling your operations. Keep the same workflows, data layer, and reporting — just expand to more sites." }
+        ]
+      },
+      "facility": {
+        "pillLabel": "Facility Management",
+        "breakdown": {
+          "widgetTitle": "Service Tickets",
+          "rows": [
+            { "label": "Maintenance", "value": "62%" },
+            { "label": "Cleaning", "value": "24%" },
+            { "label": "Inspections", "value": "14%" }
+          ]
+        },
+        "crm": { "badgeLabel": "Facility CRM", "tiles": ["Sites", "Contracts", "Tickets"] },
+        "chart": { "widgetTitle": "Tasks Closed", "delta": "+5.4%" },
+        "benefits": [
+          { "title": "Hit SLAs across every site, every shift", "body": "Track response and resolution times against contracted SLAs. Flag breaches before they escalate to credit risk on monthly invoices." },
+          { "title": "Coordinate multi-site teams without chaos", "body": "Dispatch crews, assign tickets, and follow up on field work from one operational layer — across every building you service." },
+          { "title": "Extend asset life with predictive scheduling", "body": "Track HVAC, plumbing, and electrical assets per site. Plan preventive maintenance from real usage data, not paper logs." }
+        ]
+      },
+      "transport": {
+        "pillLabel": "Medical Transport",
+        "breakdown": {
+          "widgetTitle": "Trip Mix",
+          "rows": [
+            { "label": "NEMT", "value": "48%" },
+            { "label": "Stretcher", "value": "34%" },
+            { "label": "Wheelchair", "value": "18%" }
+          ]
+        },
+        "crm": { "badgeLabel": "Dispatch CRM", "tiles": ["Routes", "Vehicles", "Crews"] },
+        "chart": { "widgetTitle": "Trips Completed", "delta": "+2.1%" },
+        "benefits": [
+          { "title": "On-time performance backed by live routing", "body": "Real-time GPS, ETA tracking, and load reassignment when delays hit. Hospitals see arrival accuracy from minute one." },
+          { "title": "Insurance and compliance without paper trails", "body": "Trip authorizations, signatures, and patient PHI captured at the point of care. Audit trail complete by the time the van returns." },
+          { "title": "Continuity of care across providers and sites", "body": "Patient history, mobility needs, and special handling notes follow each trip — no re-keying when shifts change or contracts span systems." }
+        ]
+      }
+    },
+    "transitionLead": "Modular system.",
+    "transitionEmphasis": "One operational data layer.",
+    "vsYesterday": " vs yesterday"
+  },
+  "trustBand": {
+    "heading": "Trusted by operators running complex, multi-service operations",
+    "stats": {
+      "units": { "value": 1000000, "label": "Service units delivered monthly (meals, FM tasks, transports)" },
+      "facilities": { "value": 600, "suffix": "+", "label": "Facilities and sites connected" }
+    }
+  },
+  "problem": {
+    "eyebrow": "The problem",
+    "headingDim": "Most service operations still",
+    "headingEmphasis": "run without a system",
+    "cards": [
+      { "slug": "scattered-intake", "title": "Scattered intake", "description": "Orders come from emails, Excel, and phone calls" },
+      { "slug": "manual-planning", "title": "Manual planning", "description": "Production is planned manually" },
+      { "slug": "zero-visibility", "title": "Zero visibility", "description": "No real-time visibility into delays, shortages, or risks" },
+      { "slug": "siloed-data", "title": "Siloed data", "description": "Data is inconsistent across teams (operations, finance, logistics)" },
+      { "slug": "reactive-decisions", "title": "Reactive decisions", "description": "Decisions are reactive, not data-driven" }
+    ],
+    "leadsTo": "This leads to",
+    "leadsToShort": "Leads to",
+    "outcomes": [
+      "Missed cut-offs and SLA breaches",
+      "Overproduction, shortages, and waste",
+      "Uncontrolled labor and material costs",
+      "Low visibility into contract profitability",
+      "Decisions made too late — or without full data"
+    ],
+    "prevAria": "Previous problem",
+    "nextAria": "Next problem"
+  },
+  "solution": {
+    "eyebrow": "our solution",
+    "headingDim": "Modular system.",
+    "headingEmphasis": "One operational data layer.",
+    "subtitle": "No more syncing tools. No more manual coordination. Everything runs on a single operational model, with one shared data layer.",
+    "cards": [
+      { "slug": "demand", "eyebrow": "Demand", "heading": "Every contract, every order, in one place.", "body": "Contracts, orders, diets, and SLAs — all in one structured layer. No more rebuilding from inboxes every morning." },
+      { "slug": "plan", "eyebrow": "Plan", "heading": "Plans built from what's actually happening.", "body": "Schedules, staffing, and logistics built from live demand. When something shifts, the plan shifts with it." },
+      { "slug": "execute", "eyebrow": "Execute", "heading": "Run the day. Keep the plan.", "body": "Production, deliveries, and on-site work tracked as they happen. Everyone works in the same system." },
+      { "slug": "control", "eyebrow": "Control", "heading": "See every contract, every euro.", "body": "Margins, costs, and SLAs on live data. Visible today, not at month-end." }
+    ]
+  },
+  "platform": {
+    "modules": [
+      {
+        "value": "crm",
+        "label": "CRM",
+        "title": "Clients, contracts, and facilities in one place.",
+        "body": "Every client, every contract, every site — connected to the operations they generate. Renewals, scope changes, and account history live next to the work they drive.",
+        "featuresEyebrow": "CRM Features",
+        "features": ["Healthcare Catering", "Facility Management", "Facility Management", "Facility Management", "Facility Management", "Medical Transport"]
+      },
+      {
+        "value": "tender",
+        "label": "Tender System",
+        "title": "Bid on the right tenders. Win them faster.",
+        "body": "Track public and private tenders across regions. Build winning proposals from your operational data — costs, capacity, and SLAs you can actually meet.",
+        "featuresEyebrow": "Tender Features",
+        "features": ["Active Tenders", "Proposal Builder", "Cost Calculator", "Win/Loss Analytics"]
+      },
+      {
+        "value": "catering",
+        "label": "Catering",
+        "title": "Menu cycles, diets, and production planning.",
+        "body": "Plan menu cycles, manage patient diets, and schedule production from a single source. Catch errors before meals leave the kitchen.",
+        "featuresEyebrow": "Catering Features",
+        "features": ["Menu Cycles", "Diet Plans", "Production Schedule", "Allergen Tracking"]
+      },
+      {
+        "value": "facility",
+        "label": "Facility Management",
+        "title": "Sites, work orders, and SLA tracking.",
+        "body": "Coordinate cleaning, maintenance, and security across every site. Live work-order status, SLA compliance, and resource utilization in one view.",
+        "featuresEyebrow": "FM Features",
+        "features": ["Site Directory", "Work Orders", "SLA Compliance", "Asset Registry"]
+      },
+      {
+        "value": "transport",
+        "label": "Medical Transport",
+        "title": "Routes, vehicles, and patient transfers.",
+        "body": "Dispatch and track non-emergency medical transport. Plan routes from real demand, monitor fleet, and document every transfer for billing.",
+        "featuresEyebrow": "Transport Features",
+        "features": ["Dispatch Board", "Route Optimizer", "Fleet Status", "Trip Records"]
+      },
+      {
+        "value": "mes",
+        "label": "MES",
+        "title": "Live production execution and shop-floor data.",
+        "body": "Real-time production tracking on every line. Capture downtime, yield, and quality events as they happen — not at month-end.",
+        "featuresEyebrow": "MES Features",
+        "features": ["Live Production", "Downtime Tracking", "Quality Events", "OEE Dashboard"]
+      },
+      {
+        "value": "procurement",
+        "label": "Procurement",
+        "title": "Suppliers, purchase orders, and price control.",
+        "body": "Manage suppliers, run RFQs, and approve POs against live operational demand. Catch price drift before it eats your margin.",
+        "featuresEyebrow": "Procurement Features",
+        "features": ["Supplier Catalog", "Purchase Orders", "Price Tracking", "Approval Workflow"]
+      }
+    ]
+  },
+  "configureExtendEvolve": {
+    "headingLine1": "Configure.",
+    "headingLine2": "Extend. Evolve.",
+    "pillars": [
+      { "label": "Configure", "body": "Modules, workflows, and roles shaped to your contracts, sites, and SLAs." },
+      { "label": "Extend", "body": "Net-new capabilities shipped by our engineers — without forks." },
+      { "label": "Evolve", "body": "One core system that grows with sites, contracts, and business lines." }
+    ],
+    "engineersLabel": "In-house product engineers",
+    "engineersValue": "80"
+  },
+  "reporting": {
+    "eyebrow": "Reporting & intelligence",
+    "headingLine1": "Turn operations into",
+    "headingLine2": "a system of intelligence",
+    "subtitle": "Every operation — from contracts and orders to execution, delivery, and costs — generates data. INVO captures, structures, and transforms that data into real-time insights you can act on.",
+    "steps": [
+      { "num": "01", "label": "Capture", "slug": "capture", "body": "All operations generate data automatically" },
+      { "num": "02", "label": "Structure", "slug": "structure", "body": "Data is cleaned, standardized, and connected" },
+      { "num": "03", "label": "Analyze", "slug": "analyze", "body": "System identifies inefficiencies, costs, and risks" },
+      { "num": "04", "label": "Act", "slug": "act", "body": "Insights are visualized and used for decisions" }
+    ]
+  },
+  "operationalData": {
+    "eyebrow": "Operational data",
+    "tabs": [
+      { "value": "operational-command", "label": "Orders", "body": "Overview of operational performance, process execution, resource utilization and real-time operational status." },
+      { "value": "contract-costs", "label": "Contracts", "body": "Overview of contract profitability, SLA performance, compliance and operation status." },
+      { "value": "production-planning", "label": "Production", "body": "Every production run, batch, and bottleneck in a single view" },
+      { "value": "patient-meal-counts", "label": "Workforce", "body": "Patient meal count by hospital, department, diet and meal." },
+      { "value": "logistics-traceability", "label": "Logistics", "body": "Monitor deliveries, warehouse status, claims, and end-to-end batch traceability." },
+      { "value": "procurement-coverage", "label": "Costs", "body": "Raw material coverage, supplier performance, order status and availability risk in one view." }
+    ]
+  },
+  "outcomes": {
+    "title": "From raw data to decisions",
+    "cards": [
+      "Identify which contracts are profitable",
+      "Understand performance across sites and services",
+      "Predict demand and operational needs",
+      "Detect cost leaks across operations",
+      "Optimize staffing, production, and logistics"
+    ],
+    "transitionLead": "You stop guessing, and start",
+    "transitionEmphasis": "operating on data"
+  },
+  "impact": {
+    "eyebrow": "impact",
+    "headingDim": "Operational clarity.",
+    "headingEmphasis": "Measurable financial impact.",
+    "metrics": [
+      { "value": "5–15%", "label": "Labor cost reduction" },
+      { "value": "3–10%", "label": "Material cost reduction" },
+      { "value": "30–70%", "label": "Fewer operational errors" },
+      { "value": "2–8%", "label": "Procurement savings" },
+      { "value": "50–80%", "label": "Reduction in reporting time" },
+      { "value": "+2–6pp", "label": "Margin improvement" }
+    ],
+    "calloutLead": "For a mid-size operator (~€20–50M revenue):",
+    "calloutValue": "€1M–€4M",
+    "calloutLabel": "annual savings potential"
+  },
+  "ssot": {
+    "headingDim": "Every operational fact,",
+    "headingEmphasis": "written once.",
+    "subtitle": "Demand, operations, and financials don't reconcile at month-end — they share the same source of truth, in real time.",
+    "targets": {
+      "demand": "Demand",
+      "operations": "Operations",
+      "financials": "Financials"
+    },
+    "event": {
+      "title": "Order placed",
+      "body": "requests 200 lunch trays"
+    },
+    "alt": "Order placed event → INVO operational hub → Demand, Operations, Financials"
+  },
+  "ctaFooter": {
+    "headingLine1": "See your",
+    "headingLine2": "operations in",
+    "emphasis": "one system",
+    "imageAlt": "INVO ERP — Catering dashboard preview"
+  },
+  "common": {
+    "vsYesterday": "vs yesterday"
+  }
+}

@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 36327" clip-path="url(#clip0_36_1230)">
+<path id="Polygon 1" d="M13.2286 7.89375C14.4603 5.76042 17.5395 5.76042 18.7712 7.89375L27.6261 23.2308C28.8578 25.3642 27.3182 28.0308 24.8548 28.0308H7.14505C4.68169 28.0308 3.14209 25.3642 4.37377 23.2308L13.2286 7.89375Z" fill="url(#paint0_linear_36_1230)"/>
+<circle id="Ellipse 19" cx="16" cy="23.2867" r="2" fill="var(--fill-0, white)"/>
+<path id="Rectangle 55" d="M14.2214 11.7235C14.1033 10.6694 14.9282 9.74687 15.989 9.74687C17.0575 9.74687 17.8848 10.6823 17.7543 11.7428L16.8405 19.1657C16.7849 19.6166 16.402 19.9553 15.9477 19.9553C15.4896 19.9553 15.1047 19.6111 15.0537 19.1559L14.2214 11.7235Z" fill="var(--fill-0, white)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_36_1230" x1="15.9999" y1="3.09375" x2="15.9999" y2="36.3432" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DCD2C7"/>
+<stop offset="1" stop-color="#EDEBE7"/>
+</linearGradient>
+<clipPath id="clip0_36_1230">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>

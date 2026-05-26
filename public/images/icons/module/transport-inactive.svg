@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 13">
+<path id="Rectangle 33" d="M21.4167 5C22.7975 5 23.9167 6.11929 23.9167 7.5V23.875H4.16675C2.78604 23.875 1.66675 22.7557 1.66675 21.375V7.5C1.66675 6.11929 2.78604 5 4.16675 5H21.4167Z" fill="url(#paint0_linear_36_1472)" stroke="var(--stroke-0, #F9F8F7)" stroke-width="2"/>
+<rect id="Rectangle 11" x="11.4417" y="10.8252" width="1.6" height="6.4" transform="rotate(90 11.4417 10.8252)" fill="var(--fill-0, #F9F8F7)"/>
+<rect id="Rectangle 12" x="9.04175" y="14.8252" width="1.6" height="6.4" transform="rotate(-180 9.04175 14.8252)" fill="var(--fill-0, #F9F8F7)"/>
+<path id="Rectangle 34" d="M22.9167 11.625L28.423 14.3781C29.1852 14.7592 29.6667 15.5383 29.6667 16.3906V20.625C29.6667 21.8676 28.6594 22.875 27.4167 22.875H22.9167V11.625Z" fill="var(--fill-0, #D6CDC4)"/>
+<path id="Ellipse 7" d="M22.9167 27.25C24.7807 27.25 26.2917 25.739 26.2917 23.875H19.5417C19.5417 25.739 21.0528 27.25 22.9167 27.25Z" fill="var(--fill-0, #D6CDC4)"/>
+<path id="Ellipse 8" d="M9.41675 27.25C11.2807 27.25 12.7917 25.739 12.7917 23.875H6.04175C6.04175 25.739 7.55279 27.25 9.41675 27.25Z" fill="var(--fill-0, #D6CDC4)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_36_1472" x1="22.9167" y1="14.4375" x2="2.66675" y2="14.4375" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6CDC4"/>
+<stop offset="1" stop-color="#E6E0D9"/>
+</linearGradient>
+</defs>
+</svg>

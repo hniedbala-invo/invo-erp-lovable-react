@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 137">
+<circle id="Ellipse 9" cx="12.5" cy="3.5" r="3.5" fill="url(#paint0_linear_36_1293)"/>
+<circle id="Ellipse 10" cx="5.5" cy="12.5" r="5.5" fill="var(--fill-0, #E8261B)"/>
+<circle id="Ellipse 12" cx="6" cy="26" r="3" fill="var(--fill-0, #E8261B)"/>
+<circle id="Ellipse 13" cx="21" cy="23" r="8" fill="url(#paint1_linear_36_1293)"/>
+<circle id="Ellipse 11" cx="25.5" cy="8.5" r="3.5" fill="var(--fill-0, #E8261B)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_36_1293" x1="10.7292" y1="5.48335" x2="17.3621" y2="3.45287" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8261B"/>
+<stop offset="1" stop-color="#FF8780"/>
+</linearGradient>
+<linearGradient id="paint1_linear_36_1293" x1="16.9524" y1="27.5334" x2="32.1133" y2="22.8923" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8261B"/>
+<stop offset="1" stop-color="#FF8780"/>
+</linearGradient>
+</defs>
+</svg>
