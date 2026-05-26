@@ -160,7 +160,7 @@ export function HeroSection() {
         </div>
 
         {/* Mobile grid */}
-        <div className="relative mx-1 mt-13 grid aspect-7/8 grid-cols-7 grid-rows-8 sm:hidden">
+        <div className="relative mx-1 mt-13 grid aspect-[7/8] grid-cols-7 grid-rows-8 sm:hidden">
           <div
             aria-hidden="true"
             className="hero-grid-svg pointer-events-none absolute inset-0 -z-10 overflow-hidden"
@@ -194,7 +194,7 @@ export function HeroSection() {
         </div>
 
         {/* Desktop floating */}
-        <div aria-hidden="false" className="pointer-events-none absolute left-1/2 top-6 hidden aspect-1440/935 w-full max-w-page-frame -translate-x-1/2 xl:block">
+        <div aria-hidden="false" className="pointer-events-none absolute left-1/2 top-6 hidden aspect-[1440/935] w-full max-w-page-frame -translate-x-1/2 xl:block">
           <div className="hero-metric-card hero-metric-card-l pointer-events-auto absolute left-[8.889%] top-[45.35%]">
             <HeroMetricCard title={M.meals.title} value={M.meals.value} delta={M.meals.delta} caption={` ${M.meals.caption}`} iconSrc="/images/icons/metric/meals-today.svg" />
           </div>

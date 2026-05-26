@@ -262,7 +262,7 @@ export function IndustriesSection() {
         </div>
       </div>
 
-      <SolutionCurves flipped className="relative left-1/2 -mt-px block w-screen -translate-x-1/2 max-w-page-frame lg:mt-0" />
+      <SolutionCurves flipped className="mx-auto -mt-px block w-full max-w-page-frame lg:mt-0" />
 
       <div className="mx-auto w-full max-w-landing px-5">
         <p className="industries-transition text-balance text-center font-display text-display-sm md:text-display-sm lg:text-display-sm">
